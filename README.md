@@ -1,17 +1,6 @@
 # KJボード
 
-AIとの会話や手元のメモをカードにして、位置やつながりを自分で考えるためのボードです。公開用の index.html に画面と動作に必要なコードが入っています。APIキーやデータベースの設定は不要です。
-
-## GitHub Pages で公開する
-
-1. 新しいリポジトリを作り、公開用の index.html を main ブランチの直下に置きます。編集用ZIPを使う場合は site フォルダー内の index.html を取り出してください。
-2. GitHub の Settings → Pages を開きます。
-3. Source で Deploy from a branch を選び、main と /(root) を指定して Save を押します。
-4. 公開後、表示されたURLを開きます。ページの更新は同じ位置の index.html を差し替えます。
-
-GitHub の説明 https://docs.github.com/ja/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-
-自分だけで試す場合は、index.html をブラウザで直接開けます。ファイルを直接開いたときの保存・コピーの可否はブラウザの設定に左右されます。公開先へのデータの移動にはJSONを使ってください。個人用のバックアップは公開リポジトリに入れないでください。
+AIとの会話や手元のメモをカードにして、位置やつながりを自分で考えるためのボードです。
 
 ## 会話を整理する
 
